@@ -14,9 +14,9 @@
     "test": "pnpm --filter tidarr-api test"
   },
   "devDependencies": {
-    "concurrently": "^10.0.7",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "concurrently": "^10.1.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "typescript": "^7.0.2"
   },
   "pnpm": {
